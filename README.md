@@ -10,23 +10,23 @@
   
 ### Repositories
   
-- [komodorio/validkube](https://github.com/komodorio/validkube) — ⭐ 836 · Apache-2.0 — ValidKube combines the best open-source tools to help ensure Kubernetes YAML best practices, hygiene \& security.
-- [infracost/infracost](https://github.com/infracost/infracost) — ⭐ 12,616 · Apache-2.0 — Cloud cost intelligence for engineers, AI coding agents, and CI/CD 💰📉 Shift FinOps Left\!
-- [AykutSarac/jsoncrack.com](https://github.com/AykutSarac/jsoncrack.com) — ⭐ 44,587 · Apache-2.0 — ✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs.
-- [aquasecurity/tfsec](https://github.com/aquasecurity/tfsec) — ⭐ 7,061 · MIT — Tfsec is now part of Trivy
-- [backup/backup](https://github.com/backup/backup) — ⭐ 4,859 · MIT — Easy full stack backup operations on UNIX-like systems.
-- [busser/tfautomv](https://github.com/busser/tfautomv) — ⭐ 899 · Apache-2.0 — Generate Terraform moved blocks automatically for painless refactoring
-- [doitintl/kube-no-trouble](https://github.com/doitintl/kube-no-trouble) — ⭐ 3,699 · MIT — Easily check your clusters for use of deprecated APIs
-- [kubeshark/kubeshark](https://github.com/kubeshark/kubeshark) — ⭐ 12,133 · Apache-2.0 — eBPF-powered network observability for Kubernetes. Indexes L4/L7 traffic with full K8s context, decrypts TLS without keys. Queryable by AI agents via MCP and humans via dashboard.
-- [kubernetes-sigs/headlamp](https://github.com/kubernetes-sigs/headlamp) — ⭐ 7,583 · Apache-2.0 — A Kubernetes web UI that is fully-featured, user-friendly and extensible
-- [gobackup/gobackup](https://github.com/gobackup/gobackup) — ⭐ 3,088 · MIT — 🗄 CLI tool for backup your databases, files to cloud storages in schedully.
-- [nektos/act](https://github.com/nektos/act) — ⭐ 72,598 · MIT — Run your GitHub Actions locally 🚀
-- [caarlos0/svu](https://github.com/caarlos0/svu) — ⭐ 882 · MIT — semantic version utility
-- [karol-broda/snitch](https://github.com/karol-broda/snitch) — ⭐ 3,527 · MIT — a prettier way to inspect network connections
+- [komodorio/validkube](https://github.com/komodorio/validkube) — ⭐ 832 · Apache-2.0 — ValidKube combines the best open-source tools to help ensure Kubernetes YAML best practices, hygiene \& security.
+- [infracost/infracost](https://github.com/infracost/infracost) — ⭐ 12,634 · Apache-2.0 — Cloud cost intelligence for engineers, AI coding agents, and CI/CD 💰📉 Shift FinOps Left\!
+- [AykutSarac/jsoncrack.com](https://github.com/AykutSarac/jsoncrack.com) — ⭐ 44,702 · Apache-2.0 — ✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML and CSV into interactive graphs.
+- [aquasecurity/tfsec](https://github.com/aquasecurity/tfsec) — ⭐ 7,057 · MIT — Tfsec is now part of Trivy
+- [backup/backup](https://github.com/backup/backup) — ⭐ 4,851 · MIT — Easy full stack backup operations on UNIX-like systems.
+- [busser/tfautomv](https://github.com/busser/tfautomv) — ⭐ 898 · Apache-2.0 — Generate Terraform moved blocks automatically for painless refactoring
+- [doitintl/kube-no-trouble](https://github.com/doitintl/kube-no-trouble) — ⭐ 3,700 · MIT — Easily check your clusters for use of deprecated APIs
+- [kubeshark/kubeshark](https://github.com/kubeshark/kubeshark) — ⭐ 12,160 · Apache-2.0 — eBPF-powered network observability for Kubernetes. Indexes L4/L7 traffic with full K8s context, decrypts TLS without keys. Queryable by AI agents via MCP and humans via dashboard.
+- [kubernetes-sigs/headlamp](https://github.com/kubernetes-sigs/headlamp) — ⭐ 7,728 · Apache-2.0 — A Kubernetes web UI that is fully-featured, user-friendly and extensible
+- [gobackup/gobackup](https://github.com/gobackup/gobackup) — ⭐ 3,098 · MIT — 🗄 CLI tool for backup your databases, files to cloud storages in schedully.
+- [nektos/act](https://github.com/nektos/act) — ⭐ 72,889 · MIT — Run your GitHub Actions locally 🚀
+- [caarlos0/svu](https://github.com/caarlos0/svu) — ⭐ 886 · MIT — semantic version utility
+- [karol-broda/snitch](https://github.com/karol-broda/snitch) — ⭐ 3,541 · MIT — a prettier way to inspect network connections
 - [vince-riv/argo-diff](https://github.com/vince-riv/argo-diff) — ⭐ 62 · Apache-2.0 — Go application that provides Github Pull Request comments to preview live Kubernetes manifest changes managed by ArgoCD
-- [deckrun/dockadvisor](https://github.com/deckrun/dockadvisor) — ⭐ 226 · Apache-2.0 — Lightweight Dockerfile linter that helps you write better Dockerfiles. Get instant feedback with quality scores, security checks, and 60+ best practice rules.
-- [TableProApp/TablePro](https://github.com/TableProApp/TablePro) — ⭐ 6,430 · AGPL-3.0 — Free, open-source native database client for macOS, Linux, iPhone and iPad.
-- [Automattic/harper](https://github.com/Automattic/harper) — ⭐ 17,504 · Apache-2.0 — Offline, privacy-first grammar checker. Fast, open-source, Rust-powered
+- [deckrun/dockadvisor](https://github.com/deckrun/dockadvisor) — ⭐ 225 · Apache-2.0 — Lightweight Dockerfile linter that helps you write better Dockerfiles. Get instant feedback with quality scores, security checks, and 60+ best practice rules.
+- [TableProApp/TablePro](https://github.com/TableProApp/TablePro) — ⭐ 6,603 · AGPL-3.0 — Free, open-source native database client for macOS, Linux, iPhone and iPad.
+- [Automattic/harper](https://github.com/Automattic/harper) — ⭐ 18,248 · Apache-2.0 — Offline, privacy-first grammar checker. Fast, open-source, Rust-powered
   
 ---
 *Generated by [awesomegen](https://github.com/davidcollom/awesomegen).*
